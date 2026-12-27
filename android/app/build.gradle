@@ -130,7 +130,7 @@ dependencies {
 // The Android std targets are added on demand, so a fresh toolchain self-heals.
 // ---------------------------------------------------------------------------
 def rustCrateDir = file("${projectDir}/../../rust")
-def rustJniOut = "${projectDir}/src/main/jniLibs"
+def rustJniOut = "${projectDir}/src/main/jniLibs".replace('\\', '/')
 def cargoBinDir = "${System.getenv('HOME')}/.cargo/bin"
 
 def resolveNdkDir = {
